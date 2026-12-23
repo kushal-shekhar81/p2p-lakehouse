@@ -1,0 +1,13 @@
+colorama==0.4.6
+delta_spark==4.5.0
+importlib_metadata==8.7.1
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+py4j==0.10.9.9
+Pygments==2.21.1
+pyspark==4.3.0
+pytest==9.2.0
+PyYAML==6.0.5
+ruff==0.17.8
+zipp==4.1.2
