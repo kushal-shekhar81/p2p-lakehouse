@@ -10,6 +10,7 @@ smoke_delta/
 .venv/
 spark-warehouse/
 metastore_db/
+scratch/
 
 # Distribution / packaging
 .Python
