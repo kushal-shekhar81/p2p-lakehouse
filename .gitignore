@@ -11,6 +11,7 @@ smoke_delta/
 spark-warehouse/
 metastore_db/
 scratch/
+data/
 
 # Distribution / packaging
 .Python

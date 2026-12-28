@@ -27,6 +27,7 @@ MATERIAL_GROUPS = ["M001","M002","M003","M004","M005"]
 # FERT - Finished Product
 ####
 
+VENDOR_FIELDS = ["MANDT", "LIFNR", "NAME1", "LAND1", "ORT01", "ZTERM", "ERDAT"]
 def generate_vendors(n: int, rng: random.Random) -> list[dict]:
     """Generate a list of vendors."""
     vendors = []
@@ -45,6 +46,7 @@ def generate_vendors(n: int, rng: random.Random) -> list[dict]:
         vendors.append(vendor)
     return vendors
 
+MATERIAL_FIELDS = ["MANDT", "MATNR", "MAKTX", "MTART", "MEINS", "MATKL"]
 def generate_materials(n: int, rng: random.Random) -> list[dict]:
     
     """Generate a list of materials."""
@@ -64,6 +66,7 @@ def generate_materials(n: int, rng: random.Random) -> list[dict]:
     
     return materials
 
+PLANT_FIELDS = ["MANDT", "WERKS", "NAME1", "LAND1", "ORT01", "BUKRS"]
 def generate_plants(n: int, rng:random.Random) -> list[dict]:
     """Generate a list of plants."""
     plants = []
