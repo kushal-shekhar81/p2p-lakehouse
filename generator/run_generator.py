@@ -16,7 +16,7 @@ TABLES = {
 
 def make_rng(master_seed: int, table: str) -> random.Random:
     """Create a random number generator for a specific table."""
-    return random.Random(f"{MASTER_SEED}-{table}")
+    return random.Random(f"{master_seed}-{table}")
 
 def run(master_seed: int, base_dir: Path, dt: str) -> dict[str, Path]:
     """Run the generator and return a dict of table names to file paths."""

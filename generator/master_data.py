@@ -15,7 +15,7 @@ YEARS = [2020, 2021, 2022, 2023, 2024]
 FIRST_VENDOR_NUMBER = 1000
 FIRST_MATERIAL_NUMBER = 1000
 FIRST_PLANT_CODE = 1000
-CLIENTS = "100"
+CLIENT = "100"
 
 MATERIAL_TYPES = ["ROH","HALB","FERT"]
 UNITS_OF_MEASURE = ["EA","KG","L"]
@@ -35,7 +35,7 @@ def generate_vendors(n: int, rng: random.Random) -> list[dict]:
         
         country = rng.choice(COUNTRIES)
         vendor = {
-            "MANDT": CLIENTS,
+            "MANDT": CLIENT,
             "LIFNR": f"{FIRST_VENDOR_NUMBER + i:010d}",
             "NAME1": f"Vendor {i}",
             "LAND1": country,
@@ -54,7 +54,7 @@ def generate_materials(n: int, rng: random.Random) -> list[dict]:
 
     for i in range(n):
         material = {
-            "MANDT": CLIENTS,
+            "MANDT": CLIENT,
             "MATNR": f"{FIRST_MATERIAL_NUMBER + i:018d}",
             "MAKTX": "Material " + str(i),
             "MTART": rng.choice(MATERIAL_TYPES),
@@ -67,7 +67,7 @@ def generate_materials(n: int, rng: random.Random) -> list[dict]:
     return materials
 
 PLANT_FIELDS = ["MANDT", "WERKS", "NAME1", "LAND1", "ORT01", "BUKRS"]
-def generate_plants(n: int, rng:random.Random) -> list[dict]:
+def generate_plants(n: int, rng: random.Random) -> list[dict]:
     """Generate a list of plants."""
     plants = []
 
@@ -75,7 +75,7 @@ def generate_plants(n: int, rng:random.Random) -> list[dict]:
         country = rng.choice(COUNTRIES)
         plant_code = f"{FIRST_PLANT_CODE + (i*100):04d}"
         plant = {
-            "MANDT": CLIENTS,
+            "MANDT": CLIENT,
             "WERKS": plant_code,
             "NAME1": f"Plant {plant_code}",
             "LAND1": country,
