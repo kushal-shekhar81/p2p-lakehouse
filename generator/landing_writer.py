@@ -8,6 +8,11 @@ def write_table(rows: list[dict], table: str, dt: str, base_dir: Path, fieldname
     if not rows:
         raise ValueError(f"No rows to write for table {table}")
 
+    expected = set(fieldnames)
+    for row in rows:
+        if set(row) != expected:
+            raise ValueError(f"Row keys do not match the fields for table {table}: {row}")
+
     target_dir = base_dir/table/f"dt={dt}"
     file_path = target_dir/f"{table}.csv"
 
